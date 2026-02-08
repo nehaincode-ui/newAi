@@ -1,0 +1,53 @@
+/**
+ * Homepage CSS Module - Responsive Styles
+ */
+
+.heroBanner {
+  padding: 4rem 0;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.buttons {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+/* Large Tablets & Small Laptops */
+@media screen and (max-width: 996px) {
+  .heroBanner {
+    padding: 3rem 1.5rem;
+  }
+
+  .buttons {
+    gap: 0.75rem;
+  }
+}
+
+/* Tablets */
+@media screen and (max-width: 768px) {
+  .heroBanner {
+    padding: 2.5rem 1rem;
+  }
+
+  .buttons {
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .buttons a {
+    width: 100%;
+    text-align: center;
+  }
+}
+
+/* Mobile Phones */
+@media screen and (max-width: 480px) {
+  .heroBanner {
+    padding: 2rem 0.75rem;
+  }
+}
